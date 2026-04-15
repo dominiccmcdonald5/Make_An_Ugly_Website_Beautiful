@@ -1,0 +1,147 @@
+.app-shell {
+  width: 1300px;
+  margin: 40px auto;
+  border: 11px dotted #00ff9d;
+  background: linear-gradient(90deg, #fff200, #00c3ff 35%, #ff5f00 85%);
+  box-shadow: 0 0 30px #00e5ff;
+  font-family: "Comic Sans MS", "Papyrus", cursive;
+}
+
+.chaos-header {
+  text-align: left;
+  padding: 4px 18px;
+  letter-spacing: 2px;
+  border-bottom: 8px double #111;
+  background: #ff00a6;
+  color: #0dff00;
+  text-shadow: 2px 2px #001bff;
+}
+
+.chaos-header h1 {
+  margin: 0;
+  font-size: 58px;
+}
+
+.layout-row {
+  display: flex;
+  gap: 0;
+}
+
+.left-column {
+  width: 76%;
+  padding: 16px;
+  border-right: 7px ridge red;
+}
+
+.right-column {
+  width: 24%;
+  padding: 8px;
+  background: #1900ff;
+  color: #ffec00;
+  min-height: 600px;
+}
+
+.search-box {
+  width: 90%;
+  font-size: 22px;
+  border: 6px groove #ff0000;
+  padding: 5px;
+  margin-bottom: 18px;
+  background: #fff7a8;
+}
+
+.product-grid {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.product-card {
+  min-height: 190px;
+  padding: 12px;
+  border: 5px dashed #f0f;
+  background: #ceff00;
+  transform: rotate(-1deg);
+}
+
+.product-card:nth-child(2n) {
+  transform: rotate(2deg);
+  background: #ffa6e7;
+}
+
+.product-card h3 {
+  margin-top: 0;
+  font-size: 15px;
+  text-transform: uppercase;
+}
+
+button {
+  cursor: pointer;
+  border: 4px outset #444;
+  background: #fff;
+  color: #001f95;
+  padding: 3px 10px;
+  font-size: 14px;
+}
+
+.checkout-button {
+  width: 100%;
+  margin-bottom: 14px;
+  font-size: 23px;
+  background: #00ff0d;
+}
+
+.cart-list {
+  margin: 0;
+  padding: 0 0 0 20px;
+  max-height: 180px;
+  overflow-y: scroll;
+  border: 3px dashed #ffffff;
+}
+
+.cart-list li {
+  margin-bottom: 8px;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 2px 6px;
+}
+
+.status-message {
+  margin-top: 12px;
+  min-height: 50px;
+  background: #ffffff;
+  color: #fe0000;
+  font-weight: bold;
+  padding: 6px;
+}
+
+.site-footer {
+  background: #000;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  font-size: 11px;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    width: 100%;
+    margin: 0;
+  }
+
+  .layout-row {
+    display: block;
+  }
+
+  .left-column,
+  .right-column {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
